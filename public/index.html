@@ -280,4 +280,11 @@ $('shot').onclick=async()=>{
   popup(hit,0,'السيريال ده مش متسجل: '+res.serial);
  }catch(e){if(t==run)popup([],0,'القراءة ماكملتش ('+((e&&e.code)||'?')+')')}
 };
+</script><style>#set.locked>:not(#lock){display:none!important}#set:not(.locked)>#lock{display:none}</style>
+<script>
+(()=>{const s=$('set'),box=el('div','c debt'),inp=el('input'),b=el('button','','دخول'),m=el('p');
+ box.id='lock';inp.type='password';inp.inputMode='numeric';inp.placeholder='باسورد الإعدادات';box.append(inp,b,m);s.prepend(box);s.classList.add('locked');
+ b.onclick=()=>{if(num(inp.value)===num('01120739188')&&inp.value.trim().length===11){s.classList.remove('locked');m.textContent=''}else m.textContent='الباسورد غلط';inp.value=''};
+ document.querySelector('nav').addEventListener('click',()=>{s.classList.add('locked');inp.value=m.textContent=''});
+})();
 </script></body></html>
