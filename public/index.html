@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Eyad Optics"><script src="/shim.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eyad Optics</title>
+<meta name="claude:search" content="نظام محل نظارات: أسعار الطبي والشمس بالصور، التعرف على الشمبر بالكاميرا، ودفتر ديون. Optics shop price list and debt tracker.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f8ff;--card:#fff;--ink:#0b2559;--blue:#1257d6;--pink:#ff3d8b;--line:#cfe0fb;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+:root{color-scheme:light;--c1:#0a3fa8;--c2:#2f86ff;--c3:#a9d0ff;--c4:#eef6ff}
+.old{text-decoration:line-through;opacity:.55;font-size:15px}.sw{display:flex;gap:10px;margin-top:10px}.sw button{flex:1;height:48px}
+*{box-sizing:border-box;margin:0;font-family:Cairo,system-ui,sans-serif}[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);padding-bottom:90px}
+header{background:var(--blue);text-align:center;padding:14px;border-radius:0 0 50% 50%/0 0 22px 22px}
+h1{font:36px Pacifico,cursive;color:var(--pink);background:#fff;display:inline-block;padding:0 22px 6px;border-radius:40px;direction:ltr}
+main{max-width:640px;margin:auto;padding:14px}
+input{width:100%;padding:12px;margin:5px 0;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font-size:16px}
+button,.btn{border:0;border-radius:12px;padding:11px 14px;font-weight:700;font-size:15px;background:var(--blue);color:#fff;cursor:pointer;text-align:center;display:block}
+.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line)}.pink{background:var(--pink)}
+.row{display:flex;gap:8px;margin:8px 0}.row>*{flex:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:10px;overflow:hidden}
+.c img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.price{font-size:22px;font-weight:900;color:var(--blue)}
+.debt{margin-bottom:10px}.debt .price{float:left}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px))}
+nav button{flex:1;background:none;color:var(--ink);font-size:13px;padding:10px 2px}nav button.on{background:var(--blue);color:#fff}
+#msg{text-align:center;padding:8px;font-weight:700}
+#pop{position:fixed;inset:0;z-index:20;background:#020a1ecc;display:flex;align-items:center;justify-content:center;padding:20px}
+#pop .c{width:100%;max-width:360px;max-height:85%;overflow:auto;text-align:center;padding:16px}
+#pop .price{font-size:40px}#pop button{width:100%;margin-top:8px}
+body{padding-bottom:110px}
+header{background:linear-gradient(135deg,var(--c1),var(--c2));border-radius:0 0 32px 32px;padding:22px 14px 56px}
+h1{box-shadow:0 8px 24px #05205c55}
+main{margin-top:-40px;position:relative}
+#msg:empty{display:none}#msg{background:var(--card);border-radius:14px;margin-bottom:10px;box-shadow:0 6px 18px #1257d61f}
+label.pink{padding:22px;font-size:18px;border-radius:24px;box-shadow:0 12px 28px #ff3d8b55}
+button,.btn{border-radius:16px;transition:transform .1s}button:active,.btn:active{transform:scale(.96)}
+input{border-color:transparent;border-radius:16px;box-shadow:0 2px 12px #1257d61a}input:focus{outline:2px solid var(--blue)}
+.c input{background:#f3f8ff;box-shadow:none}
+.c{border:0;border-radius:24px;box-shadow:0 10px 30px #1257d61f}
+.grid{gap:14px}.c img{aspect-ratio:1;border-radius:18px}
+.alt{background:#eaf2ff;border:0;color:var(--blue)}
+nav{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));border:0;border-radius:24px;padding:6px;max-width:616px;margin:auto;box-shadow:0 10px 34px #0a3fa833}
+nav button.on{background:linear-gradient(135deg,var(--c1),var(--c2))}
+#pop{backdrop-filter:blur(8px)}
+body{background:linear-gradient(180deg,var(--c1) 0,var(--c2) 130px,var(--c3) 260px,var(--c4) 400px,#fff 560px) no-repeat #fff;min-height:100vh}
+header{background:none;padding:26px 14px 74px;position:relative}
+header:after{content:'';position:absolute;left:0;right:0;bottom:30px;height:46px;background:#ffffff38;border-radius:45% 55% 0 0/100% 70% 0 0;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+h1{position:relative;z-index:1;font-size:40px;padding:2px 28px 10px}
+.c{background:#ffffffee;box-shadow:0 14px 34px #0a3fa824}
+nav button{font-size:11px;padding:8px 0;white-space:nowrap}nav button:first-line{font-size:17px}nav button{white-space:pre-line;line-height:1.5}
+.today{outline:2px solid var(--pink)}
+#cam{position:fixed;inset:0;z-index:30;background:#06173df2;color:#fff;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:20px;text-align:center}
+#video{width:100%;max-width:520px;margin:auto;aspect-ratio:5/2;object-fit:cover;border:3px solid var(--pink);border-radius:16px}
+#scanrow>*{padding:18px 6px;font-size:15px;border-radius:22px;display:flex;align-items:center;justify-content:center}
+</style></head><body>
+<header><h1>Eyad Optics</h1></header>
+<main>
+<div id="msg">جاري التحميل…</div>
+<section id="shop" hidden>
+ <div class="row" id="scanrow"><label class="btn pink">📷 افتح الكاميرا واعرف السعر<input id="scan" type="file" accept="image/*" capture="environment" hidden></label><button id="serbtn">🔢 سكان سيريال</button></div>
+ <div id="found"></div>
+ <div class="row"><input id="q" placeholder="ابحث بالاسم أو السيريال"><button id="addBtn" style="flex:0 0 auto">إضافة</button></div>
+ <div id="form" class="c" hidden>
+  <label class="btn alt">صوّر أو اختار صورة<input id="photo" type="file" accept="image/*" hidden></label>
+  <img id="prev" hidden>
+  <input id="name" placeholder="الاسم / الماركة / الكود"><div class="row"><input id="serial" dir="ltr" placeholder="Serial"><label class="btn" style="flex:0 0 auto">🔍 سكان<input id="sscan" type="file" accept="image/*" capture="environment" hidden></label></div><input id="info" placeholder="البيانات: اللون، المقاس، الخامة…"><input id="price" inputmode="decimal" placeholder="السعر"><input id="offer" inputmode="decimal" placeholder="سعر العرض (اختياري)">
+  <div class="row"><button id="save">حفظ</button><button class="alt" id="cancel">إلغاء</button></div>
+ </div>
+ <div class="grid" id="list"></div>
+</section>
+<section id="debts" hidden>
+ <div class="c debt"><input id="dn" placeholder="اسم الشخص"><input id="dp" type="tel" placeholder="رقم التليفون"><input id="da" inputmode="decimal" placeholder="عليه كام"><button id="dsave">إضافة دين</button></div>
+ <b id="total"></b><input id="dq" placeholder="ابحث بالاسم أو الرقم"><div id="dlist"></div>
+</section>
+<section id="deliv" hidden>
+ <div class="c debt"><input id="vn" placeholder="اسم العميل"><input id="vp" type="tel" placeholder="رقم التليفون (اختياري)"><input id="vi" placeholder="تفاصيل الطلب (اختياري)"><input id="vd" type="date" aria-label="ميعاد الاستلام"><button id="vsave">إضافة للتسليمات</button></div>
+ <b id="vcount"></b><div id="vlist"></div>
+</section>
+<section id="gard" hidden><b id="gcount"></b><div id="glist"></div></section>
+<section id="set" hidden>
+ <div class="c"><b>العملة</b><input id="cur"><button id="csave">حفظ العملة</button></div>
+ <div class="c debt"><b>خصم على كل الطبي والشمس (%)</b><input id="off" inputmode="decimal" placeholder="مثلا 10"><div class="row"><button id="offsave" class="pink">تطبيق الخصم</button><button id="offstop" class="alt">إلغاء الخصم</button></div></div>
+ <div class="c debt"><b>لون الموقع</b><div class="sw" id="colors"></div></div>
+ <div class="row"><button class="alt" id="backup">تنزيل نسخة احتياطية</button></div>
+</section>
+</main>
+<div id="cam" hidden><p>حط السيريال جوه المستطيل</p><video id="video" playsinline autoplay muted></video><button id="shot" class="pink">📸 صوّر</button><button id="camx">إغلاق</button></div>
+<nav></nav>
+<div id="pop" role="dialog" aria-modal="true" hidden></div>
+<script>
+const $=id=>document.getElementById(id),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const num=s=>parseFloat(String(s).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace('٫','.'));
+let run=0,db,sample,dl,tab='medical',data={medical:[],sun:[],debts:[],deliv:[]},cur='ج.م',img='',editId=null;
+let cfg={cur:'ج.م',off:0,color:0};
+const THEMES=[['#0a3fa8','#2f86ff','#a9d0ff','#eef6ff','#1257d6'],['#065f57','#14b8a6','#a7e8df','#ecfdfa','#0f766e'],['#4c1d95','#8b5cf6','#d3c2ff','#f5f1ff','#6d28d9'],['#111827','#4b5563','#c5cbd5','#f3f4f6','#1f2937'],['#7f1d3f','#e0528a','#f8c1d8','#fff0f6','#b4235f']];
+function theme(){const t=THEMES[cfg.color]||THEMES[0];['--c1','--c2','--c3','--c4','--blue'].forEach((k,i)=>document.documentElement.style.setProperty(k,t[i]))}
+const saveCfg=o=>write(()=>db.doc('config/main').set({...cfg,...o}));
+function priceEl(p){const d=el('div','price'),n=p.offer>0?p.offer:cfg.off>0?Math.round(p.price*(1-cfg.off/100)):p.price;if(n<p.price)d.append(el('div','old',money(p.price)));d.append(money(n)+(n<p.price?' 🔥':''));return d}
+const say=t=>$('msg').textContent=t||'';
+const money=n=>n.toLocaleString('en')+' '+cur;
+async function write(fn){try{await fn();say('تم الحفظ ✓');return true}catch(e){say('لم يتم الحفظ، جرّب تاني');return false}}
+function del(btn,fn){btn.onclick=()=>{if(btn.dataset.s){write(fn)}else{btn.dataset.s=1;btn.textContent='تأكيد؟';setTimeout(()=>{delete btn.dataset.s;btn.textContent='حذف'},3000)}}}
+[['medical','👓\nالطبي'],['sun','🕶️\nالشمس'],['deliv','📦\nالتسليمات'],['gard','✅\nالجرد'],['debts','💰\nالديون'],['set','⚙️\nالإعدادات']].forEach(([k,n])=>{const b=el('button','',n);b.dataset.k=k;b.onclick=()=>{tab=k;closeForm();$('found').replaceChildren();say();show()};document.querySelector('nav').append(b)});
+function show(){
+ document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.k==tab));
+ const shop=tab=='medical'||tab=='sun';$('shop').hidden=!shop;$('debts').hidden=tab!='debts';$('set').hidden=tab!='set';
+ if(shop)products();if(tab=='debts')debts();
+ $('deliv').hidden=tab!='deliv';$('gard').hidden=tab!='gard';if(tab=='deliv'||tab=='gard')orders();
+}
+function card(p){const c=el('div','c'),i=el('img');i.src=p.img;i.alt=p.name;c.append(i,el('div','',p.name),priceEl(p));if(p.serial){const s=el('small','',p.serial);s.dir='ltr';c.append(s)}return c}
+function products(){
+ const k=tab,q=$('q').value.toLowerCase(),flat=s=>s.toLowerCase().replace(/\s/g,''),a=data[k].filter(p=>flat(p.name).includes(flat(q))||flat(p.serial||'').includes(flat(q)));
+ $('list').replaceChildren(...a.map(p=>{const c=card(p),r=el('div','row'),e=el('button','alt','تعديل'),d=el('button','alt','حذف');
+  e.onclick=()=>{editId=p.id;img=p.img;$('name').value=p.name;$('price').value=p.price;$('offer').value=p.offer||'';$('info').value=p.info||'';$('serial').value=p.serial||'';$('prev').src=img;$('prev').hidden=false;$('form').hidden=false;$('form').scrollIntoView()};
+  del(d,()=>db.collection(k).doc(p.id).delete());r.append(e,d);c.append(r);return c}));
+ if(!a.length)$('list').append(el('p','','مفيش منتجات. دوس إضافة وصوّر أول نضارة.'));
+}
+function closeForm(){editId=null;img='';$('form').hidden=true;$('prev').hidden=true;$('name').value=$('price').value=$('info').value=$('serial').value=$('offer').value=''}
+function popup(hits,i=0,text){
+ const box=el('div','c'),p=hits[i],close=el('button','alt','إغلاق');close.onclick=()=>{run++;$('pop').hidden=true};
+ if(p){const c=card(p);box.append(...c.childNodes);if(p.info)box.append(el('p','',p.info));box.append(el('small','','اتأكد من الشكل قبل ما تقول السعر'));
+  if(hits.length>1){const n=el('button','',`مش هو ده؟ (${i+1} من ${hits.length})`);n.onclick=()=>popup(hits,(i+1)%hits.length);box.append(n)}}
+ else{box.append(el('h3','',text));if(false){const g=el('div','grid');g.style.gridTemplateColumns='repeat(3,1fr)';g.append(...data[tab].map(q=>{const im=el('img');im.src=q.img;im.alt=q.name;im.onclick=()=>{run++;popup([q])};return im}));box.append(el('small','','مستعجل؟ دوس على صورة الشمبر'),g)}}
+ box.append(close);$('pop').replaceChildren(box);$('pop').hidden=false;
+}
+const load=src=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=src});
+async function shrink(file,max){const u=URL.createObjectURL(file),i=await load(u),s=Math.min(1,max/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=i.width*s;c.height=i.height*s;c.getContext('2d').drawImage(i,0,0,c.width,c.height);URL.revokeObjectURL(u);return c}
+$('photo').onchange=async e=>{const f=e.target.files[0];if(!f)return;img=(await shrink(f,720)).toDataURL('image/jpeg',.82);$('prev').src=img;$('prev').hidden=false;e.target.value=''};
+$('sscan').onchange=async e=>{
+ const f=e.target.files[0];e.target.value='';if(!f)return;
+ if(!sample)return say('قراءة السيريال مش متاحة، اكتبه بإيدك');
+ say('بقرأ السيريال…');
+ try{const c=await shrink(f,1400),b=await new Promise(r=>c.toBlob(r,'image/jpeg',.9));
+  const r=await sample.json('Read the model and size code printed on this eyeglass frame or lens, for example 620-4 42□20-137. Copy it exactly, keeping the square symbol. Reply with JSON only: {"serial":"..."}. Use an empty string if it is not clearly readable.',{images:[b],modelTier:'quick',cache:false});
+  if(r.serial){$('serial').value=r.serial;say('راجع السيريال قبل الحفظ')}else say('السيريال مش واضح، قرّب وصوّر تاني')
+ }catch(err){say('القراءة ماكملتش ('+((err&&err.code)||'?')+')')}
+};
+$('addBtn').onclick=()=>{closeForm();$('form').hidden=false};
+$('cancel').onclick=closeForm;
+$('save').onclick=async()=>{const price=num($('price').value),name=$('name').value.trim();if(!img||!(price>=0))return say('لازم صورة وسعر');
+ const c=db.collection(tab),ref=editId?c.doc(editId):c.doc('p'+Date.now());$('save').disabled=true;
+ if(await write(()=>ref.set({name,price,offer:num($('offer').value)||0,img,info:$('info').value.trim(),serial:$('serial').value.trim()})))closeForm();$('save').disabled=false};
+$('scan').onchange=async e=>{
+ const f=e.target.files[0];e.target.value='';if(!f)return;const all=data[tab].slice(),box=$('found');box.replaceChildren();const t=++run;
+ if(!all.length)return say('ضيف منتجات الأول');
+ if(!sample)return say('التعرف بالصورة مش متاح هنا، ابحث بالاسم');
+ say();popup([],0,'بدوّر على الشمبر…');
+ try{
+  const lim=(await sample.limits()).images;if(!lim)return popup([],0,'التعرف بالصورة مش متاح هنا، ابحث بالاسم');
+  const query=await new Promise(async r=>(await shrink(f,900)).toBlob(r,'image/jpeg',.82));
+  const sheet=async(a,start)=>{const c=document.createElement('canvas');c.width=c.height=1050;const x=c.getContext('2d');x.scale(.875,.875);x.fillStyle='#fff';x.fillRect(0,0,1200,1200);
+   for(let n=0;n<a.length;n++){const i=await load(a[n].img),X=n%3*400,Y=Math.floor(n/3)*400,s=Math.min(390/i.width,350/i.height);x.drawImage(i,X+5,Y+45,i.width*s,i.height*s);x.fillStyle='#000';x.font='bold 36px sans-serif';x.fillText('#'+(start+n+1),X+10,Y+36)}
+   return new Promise(r=>c.toBlob(r,'image/jpeg',.85))};
+  const ask=async ids=>{const images=[query];const max=Math.max(1,(lim.maxCount||2)-1);
+   let found=[];for(let s=0;s<ids.length;s+=9*max){const pics=[];for(let t=s;t<Math.min(ids.length,s+9*max);t+=9)pics.push(await sheet(ids.slice(t,t+9),t));
+    const r=await sample.json('The first image is a new photo of a shop item, usually an eyeglass frame or sunglasses, but it can be any object. The other images are numbered catalog grids of saved photos. Find the saved items that are probably the same item or model. The angle, lighting, background, distance and hands will differ, so judge the object itself: shape, colors, print or logo, and details. Reply with JSON only: {"matches":[numbers of up to 3 likely items, best first]}. Look closely at the frame itself: lens shape (round, square, rectangle), rim thickness, bridge, hinges, temple arms, color and any printed text. Ignore the background. Do not pick an item whose lens shape or color clearly differs. Use an empty array only if every saved item is clearly a different object.',{images:[...images,...pics],cache:false,modelTier:'default'});
+    found.push(...(r.matches||[]))}
+   return found};
+  const hits=[...new Set(await ask(all))].map(n=>all[n-1]).filter(Boolean).slice(0,6);
+  if(t==run)popup(hits.slice(0,1),0,'الشمبر ده مش متسجل');
+ }catch(err){const why={not_granted:'لازم توافق على استخدام Claude. اقفل الصفحة وافتحها ووافق',images_unavailable:'إرسال الصور مش متاح في النسخة دي. افتح الرابط من تطبيق Claude أو المتصفح',rate_limited:'وصلت لحد الاستخدام، استنى شوية وجرّب',session_expired:'سجّل الدخول تاني',image_rejected:'الصورة مش مقبولة، صوّر تاني'}[err&&err.code]||'التعرف ماكملش، صوّر تاني';
+  if(t==run)popup([],0,why+' ('+((err&&(err.code||err.name))||'?')+')')}
+};
+function debts(){
+ const q=$('dq').value;$('total').textContent='إجمالي الديون: '+money(data.debts.reduce((s,d)=>s+d.amount,0));
+ if($('dlist').contains(document.activeElement))return;
+ $('dlist').replaceChildren(...data.debts.filter(d=>(d.name+d.phone).includes(q)).map(d=>{
+  const c=el('div','c debt'),a=el('a','',d.phone);a.href='tel:'+d.phone.replace(/[^\d+]/g,'');
+  const inp=el('input');inp.inputMode='decimal';inp.placeholder='المبلغ';const r=el('div','row'),x=el('button','alt','حذف');
+  const act=(label,sign,cls)=>{const b=el('button',cls,label);b.onclick=async()=>{const v=num(inp.value);if(!(v>0))return say('اكتب المبلغ الأول');if(sign<0&&v>d.amount)return say('المبلغ أكبر من الدين');
+    inp.blur();b.disabled=true;const log=[{v:sign*v,t:Date.now()},...(d.log||[])].slice(0,20);
+    await write(()=>db.collection('debts').doc(d.id).update({amount:Math.round((d.amount+sign*v)*100)/100,log}));b.disabled=false;debts()};return b};
+  del(x,()=>db.collection('debts').doc(d.id).delete());r.append(act('سدد',-1,''),act('زيادة',1,'pink'),x);
+  const h=el('details');h.append(el('summary','','آخر الحركات'),...(d.log||[]).map(l=>el('div','',(l.v<0?'سدد ':'زيادة ')+money(Math.abs(l.v))+' يوم '+new Date(l.t).toLocaleDateString('ar-EG'))));
+  c.append(el('span','price',money(d.amount)),el('b','',d.name),el('br'),a,inp,r,h);return c}));
+}
+const today=()=>new Date().toLocaleDateString('en-CA');
+$('vd').value=today();
+function orders(){
+ const row=(d,done)=>{const c=el('div','c debt'+(!done&&d.date<=today()?' today':'')),r=el('div','row'),b=el('button',done?'alt':'pink',done?'رجّعه للتسليمات':'تم التسليم ✓'),x=el('button','alt','حذف');
+  c.append(el('b','',d.name));
+  if(d.phone){const a=el('a','',d.phone);a.href='tel:'+d.phone.replace(/[^\d+]/g,'');c.append(el('br'),a)}
+  if(d.info)c.append(el('div','',d.info));
+  c.append(el('small','',done?'اتسلم يوم '+new Date(d.done).toLocaleDateString('ar-EG'):d.date==today()?'النهارده':(d.date<today()?'متأخر من ':'ميعاده ')+d.date));
+  b.onclick=()=>{b.disabled=true;write(()=>db.collection('deliv').doc(d.id).update({done:done?0:Date.now()}))};
+  del(x,()=>db.collection('deliv').doc(d.id).delete());r.append(b,x);c.append(r);return c};
+ const wait=data.deliv.filter(d=>!d.done).sort((a,b)=>a.date.localeCompare(b.date)),done=data.deliv.filter(d=>d.done).sort((a,b)=>b.done-a.done);
+ $('vcount').textContent='مستني التسليم: '+wait.length;$('gcount').textContent='اتسلم: '+done.length;
+ $('vlist').replaceChildren(...wait.map(d=>row(d)));$('glist').replaceChildren(...done.map(d=>row(d,true)));
+}
+$('vsave').onclick=async()=>{const name=$('vn').value.trim();if(!name)return say('اكتب اسم العميل');$('vsave').disabled=true;
+ if(await write(()=>db.collection('deliv').doc('v'+Date.now()).set({name,phone:$('vp').value.trim(),info:$('vi').value.trim(),date:$('vd').value||today(),done:0})))$('vn').value=$('vp').value=$('vi').value='';$('vsave').disabled=false};
+$('q').oninput=products;$('dq').oninput=debts;
+$('dsave').onclick=async()=>{const name=$('dn').value.trim(),amount=num($('da').value);if(!name||!(amount>0))return say('اكتب الاسم والمبلغ');
+ $('dsave').disabled=true;if(await write(()=>db.collection('debts').doc('d'+Date.now()).set({name,phone:$('dp').value.trim(),amount,log:[{v:amount,t:Date.now()}]})))$('dn').value=$('dp').value=$('da').value='';$('dsave').disabled=false};
+$('offsave').onclick=()=>{const v=num($('off').value);if(!(v>0&&v<100))return say('اكتب نسبة من 1 لـ 99');saveCfg({off:v})};
+$('offstop').onclick=()=>saveCfg({off:0});
+THEMES.forEach((t,i)=>{const b=el('button');b.style.background=t[1];b.setAttribute('aria-label','لون '+(i+1));b.onclick=()=>saveCfg({color:i});$('colors').append(b)});
+$('csave').onclick=()=>saveCfg({cur:$('cur').value.trim()||'ج.م'});
+$('backup').onclick=async()=>{try{await dl.save({filename:'eyad-optics-backup.json',data:JSON.stringify(data)})}catch(e){say('التنزيل ماتمش')}};
+(async()=>{
+ const use=n=>window.claude?window.claude.use(n):null;
+ db=await use('db');if(!db)return say('سجّل الدخول في Claude وافتح الرابط عشان البيانات تظهر');
+ say();show();
+ for(const k in data)db.collection(k).onSnapshot(s=>{data[k]=s.docs.map(d=>({...d.data(),id:d.id})).reverse();if(k==tab||k=='deliv')show()},()=>say('تعذر تحميل البيانات'));
+ db.doc('config/main').onSnapshot(s=>{if(s.exists)cfg={...cfg,...s.data()};cur=cfg.cur;$('cur').value=cur;$('off').value=cfg.off||'';theme();show()});
+ use('sample').then?.(s=>sample=s);
+ use('downloads').then?.(d=>{dl=d;$('backup').hidden=!d});
+})();
+</script>
+<script>
+const sigs=new Map();
+function signature(src){
+ const w=200,h=Math.max(1,Math.round(200*src.height/src.width)),c=document.createElement('canvas');c.width=w;c.height=h;
+ const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(src,0,0,w,h);const im=x.getImageData(0,0,w,h),d=im.data,L=[];
+ for(let i=0;i<d.length;i+=4)L.push(.3*d[i]+.6*d[i+1]+.1*d[i+2]);
+ const med=[...L].sort((a,b)=>a-b)[L.length>>1],cols=Array(w).fill(0),rows=Array(h).fill(0);
+ L.forEach((l,i)=>{const v=Math.abs(l-med);if(v>55){cols[i%w]++;rows[i/w|0]++}const g=Math.min(255,Math.max(0,v-25)*3);d[i*4]=d[i*4+1]=d[i*4+2]=g});
+ x.putImageData(im,0,0);
+ const span=(a,min)=>{let s=a.findIndex(v=>v>min),e=a.length-1;while(e>0&&a[e]<=min)e--;return s<0||e<=s?[0,a.length]:[s,e-s+1]};
+ const [bx,bw]=span(cols,2),[by,bh]=span(rows,3),o=document.createElement('canvas');o.width=48;o.height=24;
+ const y=o.getContext('2d',{willReadFrequently:true});y.drawImage(c,bx,by,bw,bh,0,0,48,24);
+ const p=y.getImageData(0,0,48,24).data,v=[];for(let i=0;i<p.length;i+=4)v.push(p[i]);
+ const m=v.reduce((a,b)=>a+b)/v.length,n=v.map(a=>a-m),len=Math.hypot(...n)||1;
+ return {v:n.map(a=>a/len),r:bw/bh};
+}
+function signature(src){
+ const W=200,H=Math.max(1,Math.round(200*src.height/src.width)),c=document.createElement('canvas');c.width=W;c.height=H;
+ const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(src,0,0,W,H);const im=x.getImageData(0,0,W,H),d=im.data,L=[];
+ for(let i=0;i<d.length;i+=4)L.push(.3*d[i]+.6*d[i+1]+.1*d[i+2]);
+ const med=[...L].sort((a,b)=>a-b)[L.length>>1],m=L.map(l=>med-l>50);
+ const fat=m.map((v,i)=>{const X=i%W,Y=i/W|0;for(let b=-2;b<=2;b++)for(let a=-2;a<=2;a++)if(X+a>=0&&X+a<W&&Y+b>=0&&Y+b<H&&m[i+b*W+a])return 1;return 0});
+ const comps=[];for(let i=0;i<fat.length;i++){if(!fat[i])continue;const st=[i],px=[];fat[i]=0;while(st.length){const j=st.pop();px.push(j);for(const k of [j-W,j+W,j%W?j-1:-1,j%W<W-1?j+1:-1])if(fat[k]){fat[k]=0;st.push(k)}}comps.push(px)}
+ const max=Math.max(...comps.map(p=>p.length));let x0=W,x1=0,y0=H,y1=0;d.fill(0);
+ for(const p of comps)if(p.length>.25*max)for(const i of p)if(m[i]){const X=i%W,Y=i/W|0;x0=Math.min(x0,X);x1=Math.max(x1,X);y0=Math.min(y0,Y);y1=Math.max(y1,Y);d[i*4]=d[i*4+1]=d[i*4+2]=255}
+ for(let i=3;i<d.length;i+=4)d[i]=255;x.putImageData(im,0,0);
+ const bw=x1-x0+1,bh=y1-y0+1;if(bw<20||bh<8)throw new Error('no frame');
+ const o=document.createElement('canvas');o.width=48;o.height=24;const y=o.getContext('2d',{willReadFrequently:true});y.drawImage(c,x0,y0,bw,bh,0,0,48,24);
+ const p=y.getImageData(0,0,48,24).data;let v=Array.from({length:1152},(_,i)=>p[i*4]);
+ const G=[.11,.21,.36,.21,.11],blur=(a,dx,dy)=>a.map((_,i)=>{let s=0;for(let k=-2;k<=2;k++){const X=Math.min(47,Math.max(0,i%48+k*dx)),Y=Math.min(23,Math.max(0,(i/48|0)+k*dy));s+=G[k+2]*a[Y*48+X]}return s});
+ v=blur(blur(v,1,0),0,1);const mean=v.reduce((a,b)=>a+b)/v.length,n=v.map(a=>a-mean),len=Math.hypot(...n)||1;
+ return {v:n.map(a=>a/len),r:bw/bh};
+}
+async function sigOf(p){const k=p.id+p.img.length+p.img.slice(-24);if(!sigs.has(k))sigs.set(k,signature(await load(p.img)));return sigs.get(k)}
+const unused=async e=>{
+ const f=e.target.files[0];e.target.value='';if(!f)return;const all=data[tab].slice(),t=++run;say();
+ if(!all.length)return say('ضيف منتجات الأول');
+ try{
+  const q=signature(await shrink(f,720)),list=[];
+  for(const p of all){const s=await sigOf(p);list.push({p,s:s.v.reduce((a,b,i)=>a+b*q.v[i],0)-.6*Math.abs(Math.log(s.r/q.r))})}
+  list.sort((a,b)=>b.s-a.s);if(t!=run)return;
+  const [a,b]=list;
+  popup((b&&a.s-b.s<.08?[a.p,b.p]:[a.p]),0,'الشمبر ده مش متسجل');
+  if(a.s<.5)$('pop').firstChild.prepend(el('b','','⚠️ مش متأكد، قارن الصورة'));
+ }catch(err){popup([],0,'الصورة ما اتقرتش، صوّر تاني')}
+};
+</script><script>
+let stream=null;
+const stopCam=()=>{if(stream)stream.getTracks().forEach(t=>t.stop());stream=null;$('cam').hidden=true};
+$('serbtn').onclick=async()=>{
+ if(!sample)return say('قراءة السيريال مش متاحة، اكتبه في البحث');
+ try{stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'environment',width:{ideal:1920},height:{ideal:1080}}});
+  $('video').srcObject=stream;$('cam').hidden=false;await $('video').play()}
+ catch(e){stopCam();say('الكاميرا ما فتحتش. وافق على إذن الكاميرا وجرّب تاني')}
+};
+$('camx').onclick=stopCam;
+document.querySelector('nav').addEventListener('click',stopCam);
+$('shot').onclick=async()=>{
+ const v=$('video'),W=v.videoWidth,H=v.videoHeight;if(!W||!stream)return;
+ const r=v.clientWidth/v.clientHeight,cw=Math.min(W,H*r),ch=cw/r,c=document.createElement('canvas');c.width=Math.min(1200,cw);c.height=c.width/r;
+ c.getContext('2d').drawImage(v,(W-cw)/2,(H-ch)/2,cw,ch,0,0,c.width,c.height);stopCam();
+ const t=++run,list=data[tab].slice();popup([],0,'بقرأ السيريال…');
+ try{const b=await new Promise(ok=>c.toBlob(ok,'image/jpeg',.9));
+  const res=await sample.json('Read the model and size code printed on this eyeglass frame. Reply with JSON only: {"serial":"..."}. Use an empty string if it is not clearly readable.',{images:[b],modelTier:'quick',cache:false});
+  if(t!=run)return;const flat=x=>String(x||'').toLowerCase().replace(/[^a-z0-9]/g,''),q=flat(res.serial);
+  if(!q)return popup([],0,'السيريال مش واضح، قرّب وصوّر تاني');
+  let hit=list.filter(p=>flat(p.serial)==q);
+  if(!hit.length&&q.length>=5)hit=list.filter(p=>{const s=flat(p.serial);return s.length>=5&&(s.includes(q)||q.includes(s))});
+  popup(hit,0,'السيريال ده مش متسجل: '+res.serial);
+ }catch(e){if(t==run)popup([],0,'القراءة ماكملتش ('+((e&&e.code)||'?')+')')}
+};
+</script></body></html>
