@@ -1,5 +1,6 @@
 const http=require('http'),fs=require('fs'),path=require('path'),crypto=require('crypto');
 const {APP_PASSWORD:PASS,ANTHROPIC_API_KEY:KEY,PORT=3000}=process.env;
+const GKEY=process.env.GEMINI_API_KEY,GMODEL=process.env.GEMINI_MODEL||'gemini-3.8-flash';
 const MODEL=process.env.ANTHROPIC_MODEL||'claude-sonnet-5-6';
 if(!PASS){console.error('Set APP_PASSWORD');process.exit(1)}
 const DIR=process.env.DATA_DIR||process.env.RAILWAY_VOLUME_MOUNT_PATH||path.join(__dirname,'data');
@@ -24,7 +25,7 @@ http.createServer(async(req,res)=>{try{
  if(!(req.headers.cookie||'').includes('t='+token))return send(res,200,login(),'text/html; charset=utf-8');
  if(url.pathname==='/api/data'){
   if(url.searchParams.get('v')==version)return send(res,200,{v:version});
-  return send(res,200,{v:version,db,ai:!!KEY});
+  return send(res,200,{v:version,db,ai:!!(KEY||GKEY)});
  }
  if(req.method==='POST'&&url.pathname.startsWith('/api/')){
   if(!(req.headers['content-type']||'').startsWith('application/json'))return send(res,415,{});
@@ -40,6 +41,12 @@ http.createServer(async(req,res)=>{try{
    save();return send(res,200,{});
   }
   if(url.pathname==='/api/ai'){
+   if(GKEY){
+    const g=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${GMODEL}:generateContent`,{method:'POST',headers:{'x-goog-api-key':GKEY,'content-type':'application/json'},body:JSON.stringify({contents:[{parts:[...b.images.map(d=>({inline_data:{mime_type:'image/jpeg',data:d}})),{text:b.prompt}]}]})});
+    const o=await g.json();if(!g.ok){console.error(o);return send(res,502,{code:g.status===429?'rate_limited':'api_error'})}
+    const f=(o.candidates?.[0]?.content?.parts||[]).map(p=>p.thought?'':p.text||'').join('').match(/\{[\s\S]*\}/);
+    return send(res,200,f?JSON.parse(f[0]):{});
+   }
    if(!KEY)return send(res,503,{code:'no_api_key'});
    const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'x-api-key':KEY,'anthropic-version':'2023-06-01','content-type':'application/json'},body:JSON.stringify({model:MODEL,max_tokens:2000,messages:[{role:'user',content:[...b.images.map(d=>({type:'image',source:{type:'base64',media_type:'image/jpeg',data:d}})),{type:'text',text:b.prompt}]}]})});
    const j=await r.json();if(!r.ok){console.error(j);return send(res,502,{code:r.status===429?'rate_limited':'api_error'})}
