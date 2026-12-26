@@ -45,7 +45,7 @@ http.createServer(async(req,res)=>{try{
     let g,o;
     for(const m of [...new Set([process.env.GEMINI_MODEL||'gemini-3.5-flash-lite','gemini-3.1-flash-lite',GMODEL])]){
      try{
-      g=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`,{signal:AbortSignal.timeout(12000),method:'POST',headers:{'x-goog-api-key':GKEY,'content-type':'application/json'},body:JSON.stringify({contents:[{parts:[...b.images.map(d=>({inline_data:{mime_type:'image/jpeg',data:d}})),{text:b.prompt}]}]})});
+      g=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`,{signal:AbortSignal.timeout(12000),method:'POST',headers:{'x-goog-api-key':GKEY,'content-type':'application/json'},body:JSON.stringify({contents:[{parts:[...b.images.map(d=>({inline_data:{mime_type:'image/jpeg',data:d}})),{text:b.prompt+(b.prompt.includes('serial')?' The text is small print on a lens or temple arm, often over a busy background. Any printed model or size number counts. Give your best reading even if you are not fully sure; return an empty string only if no characters can be read at all.':'')}]}],generationConfig:{responseMimeType:'application/json'}})});
       o=await g.json();
      }catch(x){console.error(m,x.name);g={ok:false,status:503};continue}
      console.log(m,g.status);if(g.ok)break;console.error(m,o);
@@ -53,6 +53,7 @@ http.createServer(async(req,res)=>{try{
     }
     if(!g.ok)return send(res,502,{code:g.status===429?'rate_limited':g.status===503?'busy_try_again':'api_error'})
     const f=(o.candidates?.[0]?.content?.parts||[]).map(p=>p.thought?'':p.text||'').join('').match(/\{[\s\S]*\}/);
+    console.log('reply',f?f[0]:JSON.stringify(o).slice(0,500),'image KB',Math.round(b.images[0].length*.75/1024));
     return send(res,200,f?JSON.parse(f[0]):{});
    }
    if(!KEY)return send(res,503,{code:'no_api_key'});
